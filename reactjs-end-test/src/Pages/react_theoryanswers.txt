@@ -1,0 +1,71 @@
+1. React Components
+
+Small reusable pieces of UI.
+Functional -> simple JS function.
+Class -> old style with class + render().
+
+
+
+2. State vs Props
+
+Props -> data from parent(read-only).
+State -> components own data ( can change ).
+
+
+
+
+3. Virtual DOM
+React makes a copy of real DOM in memory -> updates only changed parts -> faster UI.
+
+
+
+
+4. React Hooks
+
+Functional for state & side effects in functional components.
+useState, useEffect, useRef, useContext.
+
+
+
+
+5. useEffect vs useLayoutEffect
+
+useEffect -> runs after render.
+useLayoutEffect -> runs before paint.
+
+
+
+
+6. useMemo & useCallback
+
+useMemo -> remembers a value.
+useCallback -> remembers a function.
+
+
+
+
+7. Reconciliation & Diffing
+
+React compare old virtual DOM with new one -> updates only changed nodes.
+
+
+
+
+8. Controlled vs Uncontrolled
+
+Controlled -> input handled by state.
+Uncontrolled -> input handled by Dom.
+
+
+
+
+9. Routing
+
+Use react-router-dom -> <BrowserRouter>, <Routes>, <Route>.
+
+
+
+
+10. Performance Best Practices
+
+Memoization, lazy loading, avoid extra renders, React.memo.
